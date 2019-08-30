@@ -2,6 +2,8 @@
 Home of TSBToolSupreme,TSBSeasonGen,TSBPlayMaker
 
 
+## [TSBToolSupreme, TSBSeasonGen forum](https://tecmobowl.org/forums/topic/11106-tsb-editor-tsbtool-supreme-season-generator/)
+
 
 ### Notes
 #### Great TSB Websites:

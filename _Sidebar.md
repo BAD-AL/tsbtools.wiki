@@ -1,8 +1,5 @@
-HOME https://github.com/BAD-AL/tsbtools/wiki
-
-TSBPlayMaker https://github.com/BAD-AL/tsbtools/wiki/TSBPlayMaker-Wiki
-
-TSBSeasonGen https://github.com/BAD-AL/tsbtools/wiki/TSBSeasonGen-Wiki
-
-TSBToolSupreme https://github.com/BAD-AL/tsbtools/wiki/TSBToolSupreme-Wiki
-
+[**HOME**](https://github.com/BAD-AL/tsbtools/wiki)
+* [**TSBToolSupreme**](https://github.com/BAD-AL/tsbtools/wiki/TSBToolSupreme-Wiki)
+   *  [**Even teams TIP for TSBToolSupreme**](https://github.com/BAD-AL/tsbtools/wiki/Even-teams-TIP-for-TSBToolSupreme)
+* [**TSBPlayMaker**](https://github.com/BAD-AL/tsbtools/wiki/TSBPlayMaker-Wiki)
+* [**TSBSeasonGen**](https://github.com/BAD-AL/tsbtools/wiki/TSBSeasonGen-Wiki)

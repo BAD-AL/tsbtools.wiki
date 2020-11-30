@@ -27,6 +27,8 @@ Generate a season with the configuration specified in 'configFile.txt'
  Print help message
 
 `TSBSeasonGen /?`
+### Use from TSBToolSupreme
+If you place TSBToolSupreme in the same folder as TSBSeasonGen, a 'TSBSeasonGen' menu will appear in TSBToolSupreme (after the 'About' menu).
 
 ### Config File 
 There is a sample config file (ConfigFile.txt) included with this program.

@@ -3,4 +3,3 @@
    *  [**Even teams TIP for TSBToolSupreme**](https://github.com/BAD-AL/tsbtools/wiki/Even-teams-TIP-for-TSBToolSupreme)
 * [**TSBPlayMaker**](https://github.com/BAD-AL/tsbtools/wiki/TSBPlayMaker-Wiki)
 * [**TSBSeasonGen**](https://github.com/BAD-AL/tsbtools/wiki/TSBSeasonGen-Wiki)
-* [SNES hacking guide](https://tecmobowl.org/forums/topic/72457-snes-tsb-editing-guide/)
